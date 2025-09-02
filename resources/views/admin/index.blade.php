@@ -1,0 +1,6 @@
+@include('admin.header')
+@include('admin.sidebar')
+@include('admin.nav')
+@include('admin.widget')
+@include('admin.links')
+@include('admin.footer')

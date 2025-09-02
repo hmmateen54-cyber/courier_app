@@ -1,0 +1,6 @@
+@include('rider.header')
+@include('rider.sidebar')
+@include('rider.navbar')
+@include('rider.widget')
+@include('rider.footer')
+@include('rider.links')
